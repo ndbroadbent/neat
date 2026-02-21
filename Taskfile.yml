@@ -7,6 +7,13 @@ tasks:
     cmds:
       - bun install
 
+  seed:
+    desc: Seed demo data for local development
+    cmds:
+      - mkdir -p data
+      - bun run db:migrate
+      - npx tsx scripts/seed-demo.ts
+
   # Development
   dev:
     desc: Start development server
